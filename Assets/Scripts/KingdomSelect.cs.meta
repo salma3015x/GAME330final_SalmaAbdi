@@ -1,2 +1,15 @@
 fileFormatVersion: 2
 guid: 65fce82206cfe470ca2d1a45f6c2e593
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - kingdomPointPrefab: {fileID: 4963921191029890957, guid: a248125653d824808bcc305ec9206ad5, type: 3}
+  - kingdomButtonPrefab: {instanceID: 0}
+  - modelTransform: {instanceID: 0}
+  - kingdomButtonsContainer: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
